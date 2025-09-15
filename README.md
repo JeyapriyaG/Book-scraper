@@ -28,7 +28,6 @@ A lightweight scraper that fetches book details (title, author, price, rating, e
 📦 Installation
 # Clone repo
 git clone https://github.com/JeyapriyaG/book-scraper.git
-
 cd book-scraper
 
 # Create virtual environment
@@ -52,18 +51,6 @@ books.csv 📑
 
 books.json 📑
 
-📸 Example Output
-Title	Author	Price	Rating
-The Great Gatsby	F. Scott F.	$10.99	⭐⭐⭐⭐☆
-To Kill a Mockingbird	Harper Lee	$8.49	⭐⭐⭐⭐⭐
-1984	George Orwell	$7.99	⭐⭐⭐⭐☆
-📁 Project Structure
-book-scraper/
-├── scraper.py        # Main scraper script
-├── requirements.txt  # Dependencies
-├── books.csv         # Output (CSV)
-├── books.json        # Output (JSON)
-└── README.md         # Documentation
 
 🤝 Contributing
 
