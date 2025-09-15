@@ -33,6 +33,8 @@ cd book-scraper
 
 # Create virtual environment
 python -m venv venv
+
+# Activate environment
 source venv/bin/activate   # macOS/Linux
 venv\Scripts\activate      # Windows
 
